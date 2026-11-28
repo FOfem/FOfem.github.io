@@ -1,12 +1,12 @@
 {
-    "last_update": "November 28, 2026 | 11:22 AM",
+    "last_update": "November 28, 2026 | 07:33 PM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[11:22:00] SUCCESS: Machine Learning (3 found)",
-        "[11:22:03] SUCCESS: Front-End / React (3 found)",
-        "[11:22:05] SUCCESS: Writing / Creative (3 found)",
-        "[11:22:09] SUCCESS: Virtual Assistant (0 found)"
+        "[19:33:06] SUCCESS: Machine Learning (3 found)",
+        "[19:33:09] SUCCESS: Front-End / React (3 found)",
+        "[19:33:12] SUCCESS: Writing / Creative (3 found)",
+        "[19:33:15] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -47,16 +47,16 @@
             "query": "Writing / Creative",
             "jobs": [
                 {
+                    "position": "Copy Editor, Professional",
+                    "link": "https://jobspresso.co/job/copy-editor-professional-morning-brew/"
+                },
+                {
                     "position": "Associate Editor, Breaking News",
                     "link": "https://jobspresso.co/job/associate-editor-breaking-news-axios/"
                 },
                 {
                     "position": "Developer Relations",
                     "link": "https://jobspresso.co/job/developer-relations-linear/"
-                },
-                {
-                    "position": "Content Lead, Customer Advocacy",
-                    "link": "https://jobspresso.co/job/content-lead-customer-advocacy-ashby/"
                 }
             ]
         },
