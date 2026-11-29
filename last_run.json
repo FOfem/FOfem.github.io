@@ -1,12 +1,12 @@
 {
-    "last_update": "November 29, 2026 | 01:53 AM",
+    "last_update": "November 29, 2026 | 11:30 AM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[01:52:39] SUCCESS: Machine Learning (3 found)",
-        "[01:52:41] SUCCESS: Front-End / React (3 found)",
-        "[01:52:43] SUCCESS: Writing / Creative (3 found)",
-        "[01:53:05] SUCCESS: Virtual Assistant (0 found)"
+        "[11:30:16] SUCCESS: Machine Learning (3 found)",
+        "[11:30:19] SUCCESS: Front-End / React (3 found)",
+        "[11:30:21] SUCCESS: Writing / Creative (3 found)",
+        "[11:30:24] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -47,16 +47,16 @@
             "query": "Writing / Creative",
             "jobs": [
                 {
+                    "position": "Associate Creative Director, Copy",
+                    "link": "https://jobspresso.co/job/associate-creative-director-copy-constant-contact/"
+                },
+                {
+                    "position": "Sr. Content Creator, AP Business and Personal Finance",
+                    "link": "https://jobspresso.co/job/sr-content-creator-ap-business-and-personal-finance-khan-academy/"
+                },
+                {
                     "position": "Japanese Translator",
                     "link": "https://jobspresso.co/job/japanese-translator-chess-com/"
-                },
-                {
-                    "position": "Senior Technical Trainer and Content Developer, AI Compute Systems",
-                    "link": "https://jobspresso.co/job/senior-technical-trainer-and-content-developer-ai-compute-systems-nvidia/"
-                },
-                {
-                    "position": "Copy Editor, Professional",
-                    "link": "https://jobspresso.co/job/copy-editor-professional-morning-brew/"
                 }
             ]
         },
