@@ -1,12 +1,12 @@
 {
-    "last_update": "December 01, 2026 | 05:31 AM",
+    "last_update": "December 02, 2026 | 01:14 AM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[05:31:16] SUCCESS: Machine Learning (3 found)",
-        "[05:31:18] SUCCESS: Front-End / React (3 found)",
-        "[05:31:21] SUCCESS: Writing / Creative (3 found)",
-        "[05:31:24] SUCCESS: Virtual Assistant (0 found)"
+        "[01:13:50] SUCCESS: Machine Learning (3 found)",
+        "[01:13:53] SUCCESS: Front-End / React (3 found)",
+        "[01:13:55] SUCCESS: Writing / Creative (3 found)",
+        "[01:13:58] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "AI Content Reviewer Video Annotation",
-                    "link": "https://remoteok.com/remote-jobs/remote-ai-content-reviewer-video-annotation-imerit-1137686"
+                    "position": "Market Specialist",
+                    "link": "https://remoteok.com/remote-jobs/remote-market-specialist-quinto-1138383"
                 },
                 {
-                    "position": "Senior Data Engineer",
-                    "link": "https://remoteok.com/remote-jobs/remote-senior-data-engineer-lemon-io-1138229"
+                    "position": "AI Content Reviewer Video Annotation",
+                    "link": "https://remoteok.com/remote-jobs/remote-ai-content-reviewer-video-annotation-imerit-1137686"
                 }
             ]
         },
@@ -47,16 +47,16 @@
             "query": "Writing / Creative",
             "jobs": [
                 {
+                    "position": "Japanese Multimedia Content Reviewer (Music)",
+                    "link": "https://jobspresso.co/job/japanese-multimedia-content-reviewer-music-welo-global/"
+                },
+                {
+                    "position": "Japanese Multimedia Content Reviewer (Apps/Gaming)",
+                    "link": "https://jobspresso.co/job/japanese-multimedia-content-reviewer-apps-gaming-welo-global/"
+                },
+                {
                     "position": "Senior Developer Advocate, OpenTelemetry",
                     "link": "https://jobspresso.co/job/senior-developer-advocate-opentelemetry-datadog/"
-                },
-                {
-                    "position": "Head of Content Design, Conversion & Growth",
-                    "link": "https://jobspresso.co/job/head-of-content-design-conversion-and-growth-ethos-life/"
-                },
-                {
-                    "position": "Developer Advocate",
-                    "link": "https://jobspresso.co/job/developer-advocate-elevenlabs/"
                 }
             ]
         },
