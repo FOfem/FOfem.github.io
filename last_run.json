@@ -1,12 +1,12 @@
 {
-    "last_update": "December 03, 2026 | 01:37 AM",
+    "last_update": "December 04, 2026 | 03:54 AM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[01:36:59] SUCCESS: Machine Learning (3 found)",
-        "[01:37:02] SUCCESS: Front-End / React (3 found)",
-        "[01:37:05] SUCCESS: Writing / Creative (3 found)",
-        "[01:37:08] SUCCESS: Virtual Assistant (0 found)"
+        "[03:54:36] SUCCESS: Machine Learning (3 found)",
+        "[03:54:39] SUCCESS: Front-End / React (3 found)",
+        "[03:54:41] SUCCESS: Writing / Creative (3 found)",
+        "[03:54:44] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Market Specialist",
-                    "link": "https://remoteok.com/remote-jobs/remote-market-specialist-quinto-1138383"
-                },
-                {
                     "position": "AI Content Reviewer Video Annotation",
                     "link": "https://remoteok.com/remote-jobs/remote-ai-content-reviewer-video-annotation-imerit-1137686"
+                },
+                {
+                    "position": "Senior Data Engineer",
+                    "link": "https://remoteok.com/remote-jobs/remote-senior-data-engineer-lemon-io-1138229"
                 }
             ]
         },
