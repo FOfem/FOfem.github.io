@@ -1,12 +1,12 @@
 {
-    "last_update": "December 05, 2026 | 06:02 AM",
+    "last_update": "December 05, 2026 | 05:45 PM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[06:01:58] SUCCESS: Machine Learning (3 found)",
-        "[06:02:00] SUCCESS: Front-End / React (3 found)",
-        "[06:02:03] SUCCESS: Writing / Creative (3 found)",
-        "[06:02:06] SUCCESS: Virtual Assistant (0 found)"
+        "[17:45:03] SUCCESS: Machine Learning (3 found)",
+        "[17:45:06] SUCCESS: Front-End / React (3 found)",
+        "[17:45:08] SUCCESS: Writing / Creative (3 found)",
+        "[17:45:12] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Senior Commercial Counsel",
-                    "link": "https://remoteok.com/remote-jobs/remote-senior-commercial-counsel-sentilink-1138600"
+                    "position": "QA Lead, AI Quality Engineering",
+                    "link": "https://remoteok.com/remote-jobs/remote-qa-lead-ai-quality-engineering-urrly-1138629"
                 },
                 {
-                    "position": "Principal Product Manager - ClickStack",
-                    "link": "https://remoteok.com/remote-jobs/remote-principal-product-manager-clickstack-clickhouse-1138599"
+                    "position": "Director, Strategy & Operations",
+                    "link": "https://remoteok.com/remote-jobs/remote-director-strategy-operations-urrly-1138628"
                 }
             ]
         },
