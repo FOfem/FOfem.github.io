@@ -1,12 +1,12 @@
 {
-    "last_update": "December 05, 2026 | 05:45 PM",
+    "last_update": "December 05, 2026 | 11:50 PM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[17:45:03] SUCCESS: Machine Learning (3 found)",
-        "[17:45:06] SUCCESS: Front-End / React (3 found)",
-        "[17:45:08] SUCCESS: Writing / Creative (3 found)",
-        "[17:45:12] SUCCESS: Virtual Assistant (0 found)"
+        "[23:50:43] SUCCESS: Machine Learning (3 found)",
+        "[23:50:46] SUCCESS: Front-End / React (3 found)",
+        "[23:50:48] SUCCESS: Writing / Creative (3 found)",
+        "[23:50:52] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -47,16 +47,16 @@
             "query": "Writing / Creative",
             "jobs": [
                 {
+                    "position": "HackerRank Creator Program",
+                    "link": "https://jobspresso.co/job/hackerrank-creator-program-hackerrank/"
+                },
+                {
                     "position": "Korean to Indonesian Lyrics Evaluator/Annotator",
                     "link": "https://jobspresso.co/job/korean-to-indonesian-lyrics-evaluator-annotator-welo-global/"
                 },
                 {
                     "position": "Developer Advocate",
                     "link": "https://jobspresso.co/job/developer-advocate-metabase/"
-                },
-                {
-                    "position": "Curation Internship \u2013 Summer 2027",
-                    "link": "https://jobspresso.co/job/curation-internship-summer-2027-opensesame/"
                 }
             ]
         },
