@@ -1,12 +1,12 @@
 {
-    "last_update": "December 04, 2026 | 10:19 PM",
+    "last_update": "December 05, 2026 | 06:02 AM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[22:19:17] SUCCESS: Machine Learning (3 found)",
-        "[22:19:20] SUCCESS: Front-End / React (3 found)",
-        "[22:19:23] SUCCESS: Writing / Creative (3 found)",
-        "[22:19:26] SUCCESS: Virtual Assistant (0 found)"
+        "[06:01:58] SUCCESS: Machine Learning (3 found)",
+        "[06:02:00] SUCCESS: Front-End / React (3 found)",
+        "[06:02:03] SUCCESS: Writing / Creative (3 found)",
+        "[06:02:06] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "AI Content Reviewer Video Annotation",
-                    "link": "https://remoteok.com/remote-jobs/remote-ai-content-reviewer-video-annotation-imerit-1137686"
+                    "position": "Senior Commercial Counsel",
+                    "link": "https://remoteok.com/remote-jobs/remote-senior-commercial-counsel-sentilink-1138600"
                 },
                 {
-                    "position": "Membership Content Producer",
-                    "link": "https://remoteok.com/remote-jobs/remote-membership-content-producer-healthy-gamer-1138580"
+                    "position": "Principal Product Manager - ClickStack",
+                    "link": "https://remoteok.com/remote-jobs/remote-principal-product-manager-clickstack-clickhouse-1138599"
                 }
             ]
         },
@@ -47,16 +47,16 @@
             "query": "Writing / Creative",
             "jobs": [
                 {
+                    "position": "Korean to Indonesian Lyrics Evaluator/Annotator",
+                    "link": "https://jobspresso.co/job/korean-to-indonesian-lyrics-evaluator-annotator-welo-global/"
+                },
+                {
+                    "position": "Developer Advocate",
+                    "link": "https://jobspresso.co/job/developer-advocate-metabase/"
+                },
+                {
                     "position": "Curation Internship \u2013 Summer 2027",
                     "link": "https://jobspresso.co/job/curation-internship-summer-2027-opensesame/"
-                },
-                {
-                    "position": "Principal, Executive Communications",
-                    "link": "https://jobspresso.co/job/principal-executive-communications-wikimedia-foundation/"
-                },
-                {
-                    "position": "Staff DX Engineer",
-                    "link": "https://jobspresso.co/job/staff-dx-engineer-render/"
                 }
             ]
         },
