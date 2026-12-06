@@ -1,12 +1,12 @@
 {
-    "last_update": "December 05, 2026 | 11:50 PM",
+    "last_update": "December 06, 2026 | 05:51 AM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[23:50:43] SUCCESS: Machine Learning (3 found)",
-        "[23:50:46] SUCCESS: Front-End / React (3 found)",
-        "[23:50:48] SUCCESS: Writing / Creative (3 found)",
-        "[23:50:52] SUCCESS: Virtual Assistant (0 found)"
+        "[05:51:27] SUCCESS: Machine Learning (3 found)",
+        "[05:51:29] SUCCESS: Front-End / React (3 found)",
+        "[05:51:32] SUCCESS: Writing / Creative (3 found)",
+        "[05:51:35] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "QA Lead, AI Quality Engineering",
-                    "link": "https://remoteok.com/remote-jobs/remote-qa-lead-ai-quality-engineering-urrly-1138629"
+                    "position": "Deployment Strategist, Public Sector (Federal & SLED) - North America",
+                    "link": "https://remoteok.com/remote-jobs/remote-deployment-strategist-public-sector-federal-sled-north-america-elevenlabs-1138648"
                 },
                 {
-                    "position": "Director, Strategy & Operations",
-                    "link": "https://remoteok.com/remote-jobs/remote-director-strategy-operations-urrly-1138628"
+                    "position": "Solutions Architect, Onchain Compliance - EMEA",
+                    "link": "https://remoteok.com/remote-jobs/remote-solutions-architect-onchain-compliance-emea-trm-labs-1138647"
                 }
             ]
         },
@@ -47,16 +47,16 @@
             "query": "Writing / Creative",
             "jobs": [
                 {
+                    "position": "Content Developer",
+                    "link": "https://jobspresso.co/job/content-developer-centralreach/"
+                },
+                {
                     "position": "HackerRank Creator Program",
                     "link": "https://jobspresso.co/job/hackerrank-creator-program-hackerrank/"
                 },
                 {
                     "position": "Korean to Indonesian Lyrics Evaluator/Annotator",
                     "link": "https://jobspresso.co/job/korean-to-indonesian-lyrics-evaluator-annotator-welo-global/"
-                },
-                {
-                    "position": "Developer Advocate",
-                    "link": "https://jobspresso.co/job/developer-advocate-metabase/"
                 }
             ]
         },
