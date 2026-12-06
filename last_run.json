@@ -1,12 +1,12 @@
 {
-    "last_update": "December 06, 2026 | 05:51 AM",
+    "last_update": "December 06, 2026 | 03:16 PM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[05:51:27] SUCCESS: Machine Learning (3 found)",
-        "[05:51:29] SUCCESS: Front-End / React (3 found)",
-        "[05:51:32] SUCCESS: Writing / Creative (3 found)",
-        "[05:51:35] SUCCESS: Virtual Assistant (0 found)"
+        "[15:15:56] SUCCESS: Machine Learning (3 found)",
+        "[15:15:58] SUCCESS: Front-End / React (3 found)",
+        "[15:16:00] SUCCESS: Writing / Creative (3 found)",
+        "[15:16:04] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Deployment Strategist, Public Sector (Federal & SLED) - North America",
-                    "link": "https://remoteok.com/remote-jobs/remote-deployment-strategist-public-sector-federal-sled-north-america-elevenlabs-1138648"
+                    "position": "Client Success Manager, Partnerships",
+                    "link": "https://remoteok.com/remote-jobs/remote-client-success-manager-partnerships-cfra-research-1138677"
                 },
                 {
-                    "position": "Solutions Architect, Onchain Compliance - EMEA",
-                    "link": "https://remoteok.com/remote-jobs/remote-solutions-architect-onchain-compliance-emea-trm-labs-1138647"
+                    "position": "Data Scientist, Equity Research",
+                    "link": "https://remoteok.com/remote-jobs/remote-data-scientist-equity-research-cfra-research-1138676"
                 }
             ]
         },
@@ -47,16 +47,16 @@
             "query": "Writing / Creative",
             "jobs": [
                 {
-                    "position": "Content Developer",
-                    "link": "https://jobspresso.co/job/content-developer-centralreach/"
+                    "position": "Senior Developer Relations Engineer",
+                    "link": "https://jobspresso.co/job/senior-developer-relations-engineer-qdrant/"
                 },
                 {
-                    "position": "HackerRank Creator Program",
-                    "link": "https://jobspresso.co/job/hackerrank-creator-program-hackerrank/"
+                    "position": "Specialist III, Knowledge Base",
+                    "link": "https://jobspresso.co/job/specialist-iii-knowledge-base-grow-therapy-2/"
                 },
                 {
-                    "position": "Korean to Indonesian Lyrics Evaluator/Annotator",
-                    "link": "https://jobspresso.co/job/korean-to-indonesian-lyrics-evaluator-annotator-welo-global/"
+                    "position": "Vice President, Storytelling & Communications",
+                    "link": "https://jobspresso.co/job/vice-president-storytelling-and-communications-6sense/"
                 }
             ]
         },
