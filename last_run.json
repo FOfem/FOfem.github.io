@@ -1,12 +1,12 @@
 {
-    "last_update": "December 06, 2026 | 11:56 PM",
+    "last_update": "December 07, 2026 | 06:22 AM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[23:55:54] SUCCESS: Machine Learning (3 found)",
-        "[23:55:57] SUCCESS: Front-End / React (3 found)",
-        "[23:55:59] SUCCESS: Writing / Creative (3 found)",
-        "[23:56:05] SUCCESS: Virtual Assistant (0 found)"
+        "[06:22:35] SUCCESS: Machine Learning (3 found)",
+        "[06:22:38] SUCCESS: Front-End / React (3 found)",
+        "[06:22:40] SUCCESS: Writing / Creative (3 found)",
+        "[06:22:43] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Senior Security Engineer AI and Cloud",
-                    "link": "https://remoteok.com/remote-jobs/remote-senior-security-engineer-ai-and-cloud-simspace-corporation-1138681"
+                    "position": "Mineral Economist",
+                    "link": "https://remoteok.com/remote-jobs/remote-mineral-economist-aecom-1138701"
                 },
                 {
-                    "position": "Software Engineer",
-                    "link": "https://remoteok.com/remote-jobs/remote-software-engineer-bhg-financial-1138680"
+                    "position": "Senior Project Manager / Project Director - Industrial Hygiene (Relocation to San Francisco Bay Area)",
+                    "link": "https://remoteok.com/remote-jobs/remote-senior-project-manager-project-director-industrial-hygiene-relocation-to-san-francisco-bay-area-j-s-held-llc-1138700"
                 }
             ]
         },
@@ -47,16 +47,16 @@
             "query": "Writing / Creative",
             "jobs": [
                 {
+                    "position": "Documentation Engineer",
+                    "link": "https://jobspresso.co/job/documentation-engineer-astronomer/"
+                },
+                {
                     "position": "AtomEngine Enablement Content Creator",
                     "link": "https://jobspresso.co/job/atomengine-enablement-content-creator-onebrief/"
                 },
                 {
                     "position": "Medical Content Specialist",
                     "link": "https://jobspresso.co/job/medical-content-specialist-everlywell/"
-                },
-                {
-                    "position": "Sr. Copywriter",
-                    "link": "https://jobspresso.co/job/sr-copywriter-acorns/"
                 }
             ]
         },
