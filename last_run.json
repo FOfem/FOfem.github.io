@@ -1,12 +1,12 @@
 {
-    "last_update": "December 08, 2026 | 09:51 AM",
+    "last_update": "December 08, 2026 | 11:07 PM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[09:51:19] SUCCESS: Machine Learning (3 found)",
-        "[09:51:22] SUCCESS: Front-End / React (3 found)",
-        "[09:51:24] SUCCESS: Writing / Creative (3 found)",
-        "[09:51:28] SUCCESS: Virtual Assistant (0 found)"
+        "[23:06:53] SUCCESS: Machine Learning (3 found)",
+        "[23:06:56] SUCCESS: Front-End / React (3 found)",
+        "[23:06:58] SUCCESS: Writing / Creative (3 found)",
+        "[23:07:01] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Cloud Engineer - Remote - US",
-                    "link": "https://remoteok.com/remote-jobs/remote-cloud-engineer-remote-us-valsoft-corporation-1138763"
+                    "position": "Entry Level Market Specialist ( Full Training Provide",
+                    "link": "https://remoteok.com/remote-jobs/remote-entry-level-market-specialist-full-training-provide-hillside-assets-limited-1138770"
                 },
                 {
-                    "position": "Platform Software Engineer - Staff/Principal",
-                    "link": "https://remoteok.com/remote-jobs/remote-platform-software-engineer-staff-principal-seeq-1138762"
+                    "position": "English into Hmong Financial/Banking freelance linguists",
+                    "link": "https://remoteok.com/remote-jobs/remote-english-into-hmong-financial-banking-freelance-linguists-transperfect-1138784"
                 }
             ]
         },
@@ -47,16 +47,16 @@
             "query": "Writing / Creative",
             "jobs": [
                 {
+                    "position": "Sr. Copywriter \u2013 Kraken Pro",
+                    "link": "https://jobspresso.co/job/sr-copywriter-kraken-pro-kraken/"
+                },
+                {
                     "position": "Documentation Engineer",
                     "link": "https://jobspresso.co/job/documentation-engineer-astronomer/"
                 },
                 {
                     "position": "AtomEngine Enablement Content Creator",
                     "link": "https://jobspresso.co/job/atomengine-enablement-content-creator-onebrief/"
-                },
-                {
-                    "position": "Medical Content Specialist",
-                    "link": "https://jobspresso.co/job/medical-content-specialist-everlywell/"
                 }
             ]
         },
