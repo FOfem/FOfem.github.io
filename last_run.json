@@ -1,12 +1,12 @@
 {
-    "last_update": "December 10, 2026 | 02:24 AM",
+    "last_update": "December 10, 2026 | 05:44 PM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[02:24:38] SUCCESS: Machine Learning (3 found)",
-        "[02:24:41] SUCCESS: Front-End / React (3 found)",
-        "[02:24:43] SUCCESS: Writing / Creative (3 found)",
-        "[02:24:46] SUCCESS: Virtual Assistant (0 found)"
+        "[17:44:02] SUCCESS: Machine Learning (3 found)",
+        "[17:44:04] SUCCESS: Front-End / React (3 found)",
+        "[17:44:07] SUCCESS: Writing / Creative (3 found)",
+        "[17:44:13] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -21,8 +21,8 @@
                     "link": "https://remoteok.com/remote-jobs/remote-entry-level-market-specialist-full-training-provide-hillside-assets-limited-1138770"
                 },
                 {
-                    "position": "Sales Development Representative | NYC or Boston | Remote",
-                    "link": "https://remoteok.com/remote-jobs/remote-sales-development-representative-nyc-or-boston-remote-grafana-labs-1138836"
+                    "position": "Study Start Up and Regulatory Affairs Specialist/Senior SSU & RA Specialist role- Europe",
+                    "link": "https://remoteok.com/remote-jobs/remote-study-start-up-and-regulatory-affairs-specialist-senior-ssu-ra-specialist-role-europe-ergomed-1138855"
                 }
             ]
         },
@@ -47,16 +47,16 @@
             "query": "Writing / Creative",
             "jobs": [
                 {
+                    "position": "Reporter, Axios Lansing",
+                    "link": "https://jobspresso.co/job/reporter-axios-lansing-axios/"
+                },
+                {
+                    "position": "Reporter, Axios Montgomery",
+                    "link": "https://jobspresso.co/job/reporter-axios-montgomery-axios/"
+                },
+                {
                     "position": "Knowledge Engineer, Customer Education",
                     "link": "https://jobspresso.co/job/knowledge-engineer-customer-education-vanta/"
-                },
-                {
-                    "position": "Sr. Copywriter \u2013 Kraken Pro",
-                    "link": "https://jobspresso.co/job/sr-copywriter-kraken-pro-kraken/"
-                },
-                {
-                    "position": "Documentation Engineer",
-                    "link": "https://jobspresso.co/job/documentation-engineer-astronomer/"
                 }
             ]
         },
