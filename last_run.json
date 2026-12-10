@@ -1,12 +1,12 @@
 {
-    "last_update": "December 09, 2026 | 09:42 AM",
+    "last_update": "December 10, 2026 | 02:24 AM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[09:42:15] SUCCESS: Machine Learning (3 found)",
-        "[09:42:18] SUCCESS: Front-End / React (3 found)",
-        "[09:42:20] SUCCESS: Writing / Creative (3 found)",
-        "[09:42:23] SUCCESS: Virtual Assistant (0 found)"
+        "[02:24:38] SUCCESS: Machine Learning (3 found)",
+        "[02:24:41] SUCCESS: Front-End / React (3 found)",
+        "[02:24:43] SUCCESS: Writing / Creative (3 found)",
+        "[02:24:46] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -21,8 +21,8 @@
                     "link": "https://remoteok.com/remote-jobs/remote-entry-level-market-specialist-full-training-provide-hillside-assets-limited-1138770"
                 },
                 {
-                    "position": "Technical Assistant - Food Advisory",
-                    "link": "https://remoteok.com/remote-jobs/remote-technical-assistant-food-advisory-sgs-1138808"
+                    "position": "Sales Development Representative | NYC or Boston | Remote",
+                    "link": "https://remoteok.com/remote-jobs/remote-sales-development-representative-nyc-or-boston-remote-grafana-labs-1138836"
                 }
             ]
         },
