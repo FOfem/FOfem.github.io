@@ -1,12 +1,12 @@
 {
-    "last_update": "December 10, 2026 | 05:44 PM",
+    "last_update": "December 11, 2026 | 08:54 AM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[17:44:02] SUCCESS: Machine Learning (3 found)",
-        "[17:44:04] SUCCESS: Front-End / React (3 found)",
-        "[17:44:07] SUCCESS: Writing / Creative (3 found)",
-        "[17:44:13] SUCCESS: Virtual Assistant (0 found)"
+        "[08:54:05] SUCCESS: Machine Learning (3 found)",
+        "[08:54:08] SUCCESS: Front-End / React (3 found)",
+        "[08:54:11] SUCCESS: Writing / Creative (3 found)",
+        "[08:54:14] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -21,8 +21,8 @@
                     "link": "https://remoteok.com/remote-jobs/remote-entry-level-market-specialist-full-training-provide-hillside-assets-limited-1138770"
                 },
                 {
-                    "position": "Study Start Up and Regulatory Affairs Specialist/Senior SSU & RA Specialist role- Europe",
-                    "link": "https://remoteok.com/remote-jobs/remote-study-start-up-and-regulatory-affairs-specialist-senior-ssu-ra-specialist-role-europe-ergomed-1138855"
+                    "position": "Content Marketer",
+                    "link": "https://remoteok.com/remote-jobs/remote-content-marketer-pave-bank-1138869"
                 }
             ]
         },
@@ -47,16 +47,16 @@
             "query": "Writing / Creative",
             "jobs": [
                 {
-                    "position": "Reporter, Axios Lansing",
-                    "link": "https://jobspresso.co/job/reporter-axios-lansing-axios/"
+                    "position": "Head of Content & Communities",
+                    "link": "https://jobspresso.co/job/head-of-content-and-communities-jeeves/"
                 },
                 {
-                    "position": "Reporter, Axios Montgomery",
-                    "link": "https://jobspresso.co/job/reporter-axios-montgomery-axios/"
+                    "position": "Director, Editorial",
+                    "link": "https://jobspresso.co/job/director-editorial-engine/"
                 },
                 {
-                    "position": "Knowledge Engineer, Customer Education",
-                    "link": "https://jobspresso.co/job/knowledge-engineer-customer-education-vanta/"
+                    "position": "Senior User Experience Copywriter",
+                    "link": "https://jobspresso.co/job/senior-user-experience-copywriter-thrive-market/"
                 }
             ]
         },
