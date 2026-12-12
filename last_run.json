@@ -1,12 +1,12 @@
 {
-    "last_update": "December 12, 2026 | 02:09 AM",
+    "last_update": "December 12, 2026 | 05:44 PM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[02:09:33] SUCCESS: Machine Learning (3 found)",
-        "[02:09:36] SUCCESS: Front-End / React (3 found)",
-        "[02:09:38] SUCCESS: Writing / Creative (3 found)",
-        "[02:09:41] SUCCESS: Virtual Assistant (0 found)"
+        "[17:44:15] SUCCESS: Machine Learning (3 found)",
+        "[17:44:17] SUCCESS: Front-End / React (3 found)",
+        "[17:44:20] SUCCESS: Writing / Creative (3 found)",
+        "[17:44:23] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -21,8 +21,8 @@
                     "link": "https://remoteok.com/remote-jobs/remote-entry-level-market-specialist-full-training-provide-hillside-assets-limited-1138770"
                 },
                 {
-                    "position": "Senior Product Marketing Manager (maternity leave coverage)",
-                    "link": "https://remoteok.com/remote-jobs/remote-senior-product-marketing-manager-maternity-leave-coverage-salsify-1138892"
+                    "position": "Technical Account Manager - Trackman Range",
+                    "link": "https://remoteok.com/remote-jobs/remote-technical-account-manager-trackman-range-trackman-a-s-1138901"
                 }
             ]
         },
