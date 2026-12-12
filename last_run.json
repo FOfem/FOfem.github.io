@@ -1,12 +1,12 @@
 {
-    "last_update": "December 11, 2026 | 08:54 AM",
+    "last_update": "December 12, 2026 | 02:09 AM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[08:54:05] SUCCESS: Machine Learning (3 found)",
-        "[08:54:08] SUCCESS: Front-End / React (3 found)",
-        "[08:54:11] SUCCESS: Writing / Creative (3 found)",
-        "[08:54:14] SUCCESS: Virtual Assistant (0 found)"
+        "[02:09:33] SUCCESS: Machine Learning (3 found)",
+        "[02:09:36] SUCCESS: Front-End / React (3 found)",
+        "[02:09:38] SUCCESS: Writing / Creative (3 found)",
+        "[02:09:41] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -21,8 +21,8 @@
                     "link": "https://remoteok.com/remote-jobs/remote-entry-level-market-specialist-full-training-provide-hillside-assets-limited-1138770"
                 },
                 {
-                    "position": "Content Marketer",
-                    "link": "https://remoteok.com/remote-jobs/remote-content-marketer-pave-bank-1138869"
+                    "position": "Senior Product Marketing Manager (maternity leave coverage)",
+                    "link": "https://remoteok.com/remote-jobs/remote-senior-product-marketing-manager-maternity-leave-coverage-salsify-1138892"
                 }
             ]
         },
