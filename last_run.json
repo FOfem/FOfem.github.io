@@ -1,12 +1,12 @@
 {
-    "last_update": "December 13, 2026 | 07:19 AM",
+    "last_update": "December 14, 2026 | 12:32 AM",
     "status": "Online",
-    "total_found": 6,
+    "total_found": 9,
     "logs": [
-        "[07:19:48] SUCCESS: Machine Learning (3 found)",
-        "[07:19:51] SUCCESS: Front-End / React (3 found)",
-        "[07:19:53] SUCCESS: Writing / Creative (0 found)",
-        "[07:19:55] SUCCESS: Virtual Assistant (0 found)"
+        "[00:31:55] SUCCESS: Machine Learning (3 found)",
+        "[00:31:58] SUCCESS: Front-End / React (3 found)",
+        "[00:32:00] SUCCESS: Writing / Creative (3 found)",
+        "[00:32:03] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -21,8 +21,8 @@
                     "link": "https://remoteok.com/remote-jobs/remote-entry-level-market-specialist-full-training-provide-hillside-assets-limited-1138770"
                 },
                 {
-                    "position": "Staff Backend Engineer, Unified Search and Query API",
-                    "link": "https://remoteok.com/remote-jobs/remote-staff-backend-engineer-unified-search-and-query-api-gitlab-1138907"
+                    "position": "AI Software Engineer",
+                    "link": "https://remoteok.com/remote-jobs/remote-ai-software-engineer-ensono-1138911"
                 }
             ]
         },
@@ -45,7 +45,20 @@
         },
         {
             "query": "Writing / Creative",
-            "jobs": []
+            "jobs": [
+                {
+                    "position": "Recipe Reviewer",
+                    "link": "https://jobspresso.co/job/recipe-reviewer-hungryroot/"
+                },
+                {
+                    "position": "Director, Editorial Content and Strategy",
+                    "link": "https://jobspresso.co/job/director-editorial-content-and-strategy-astronomer/"
+                },
+                {
+                    "position": "Senior Content Designer",
+                    "link": "https://jobspresso.co/job/senior-content-designer-virta-health/"
+                }
+            ]
         },
         {
             "query": "Virtual Assistant",
