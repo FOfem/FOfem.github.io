@@ -1,12 +1,12 @@
 {
-    "last_update": "December 14, 2026 | 12:32 AM",
+    "last_update": "December 14, 2026 | 06:32 PM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[00:31:55] SUCCESS: Machine Learning (3 found)",
-        "[00:31:58] SUCCESS: Front-End / React (3 found)",
-        "[00:32:00] SUCCESS: Writing / Creative (3 found)",
-        "[00:32:03] SUCCESS: Virtual Assistant (0 found)"
+        "[18:32:20] SUCCESS: Machine Learning (3 found)",
+        "[18:32:23] SUCCESS: Front-End / React (3 found)",
+        "[18:32:25] SUCCESS: Writing / Creative (3 found)",
+        "[18:32:29] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -21,8 +21,8 @@
                     "link": "https://remoteok.com/remote-jobs/remote-entry-level-market-specialist-full-training-provide-hillside-assets-limited-1138770"
                 },
                 {
-                    "position": "AI Software Engineer",
-                    "link": "https://remoteok.com/remote-jobs/remote-ai-software-engineer-ensono-1138911"
+                    "position": "Sales Enablement Manager",
+                    "link": "https://remoteok.com/remote-jobs/remote-sales-enablement-manager-think-ahead-1138948"
                 }
             ]
         },
@@ -47,16 +47,16 @@
             "query": "Writing / Creative",
             "jobs": [
                 {
-                    "position": "Recipe Reviewer",
-                    "link": "https://jobspresso.co/job/recipe-reviewer-hungryroot/"
+                    "position": "Director of Knowledge Management",
+                    "link": "https://jobspresso.co/job/director-of-knowledge-management-ashby/"
                 },
                 {
-                    "position": "Director, Editorial Content and Strategy",
-                    "link": "https://jobspresso.co/job/director-editorial-content-and-strategy-astronomer/"
+                    "position": "Staff Developer Advocate \u2013 Content",
+                    "link": "https://jobspresso.co/job/staff-developer-advocate-content-livekit/"
                 },
                 {
-                    "position": "Senior Content Designer",
-                    "link": "https://jobspresso.co/job/senior-content-designer-virta-health/"
+                    "position": "Content Strategist",
+                    "link": "https://jobspresso.co/job/content-strategist-nava/"
                 }
             ]
         },
