@@ -1,12 +1,12 @@
 {
-    "last_update": "December 14, 2026 | 06:32 PM",
+    "last_update": "December 15, 2026 | 03:16 PM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[18:32:20] SUCCESS: Machine Learning (3 found)",
-        "[18:32:23] SUCCESS: Front-End / React (3 found)",
-        "[18:32:25] SUCCESS: Writing / Creative (3 found)",
-        "[18:32:29] SUCCESS: Virtual Assistant (0 found)"
+        "[15:16:44] SUCCESS: Machine Learning (3 found)",
+        "[15:16:46] SUCCESS: Front-End / React (3 found)",
+        "[15:16:49] SUCCESS: Writing / Creative (3 found)",
+        "[15:16:52] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -21,8 +21,8 @@
                     "link": "https://remoteok.com/remote-jobs/remote-entry-level-market-specialist-full-training-provide-hillside-assets-limited-1138770"
                 },
                 {
-                    "position": "Sales Enablement Manager",
-                    "link": "https://remoteok.com/remote-jobs/remote-sales-enablement-manager-think-ahead-1138948"
+                    "position": "Geologist IV",
+                    "link": "https://remoteok.com/remote-jobs/remote-geologist-iv-aecom-1139011"
                 }
             ]
         },
@@ -47,16 +47,16 @@
             "query": "Writing / Creative",
             "jobs": [
                 {
-                    "position": "Director of Knowledge Management",
-                    "link": "https://jobspresso.co/job/director-of-knowledge-management-ashby/"
+                    "position": "Developer Relations Lead",
+                    "link": "https://jobspresso.co/job/developer-relations-lead-clear-street/"
                 },
                 {
-                    "position": "Staff Developer Advocate \u2013 Content",
-                    "link": "https://jobspresso.co/job/staff-developer-advocate-content-livekit/"
+                    "position": "Communications",
+                    "link": "https://jobspresso.co/job/communications-linear/"
                 },
                 {
-                    "position": "Content Strategist",
-                    "link": "https://jobspresso.co/job/content-strategist-nava/"
+                    "position": "Senior Content Producer",
+                    "link": "https://jobspresso.co/job/senior-content-producer-vanta/"
                 }
             ]
         },
