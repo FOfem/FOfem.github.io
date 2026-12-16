@@ -1,12 +1,12 @@
 {
-    "last_update": "December 15, 2026 | 03:16 PM",
+    "last_update": "December 16, 2026 | 08:22 AM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[15:16:44] SUCCESS: Machine Learning (3 found)",
-        "[15:16:46] SUCCESS: Front-End / React (3 found)",
-        "[15:16:49] SUCCESS: Writing / Creative (3 found)",
-        "[15:16:52] SUCCESS: Virtual Assistant (0 found)"
+        "[08:22:44] SUCCESS: Machine Learning (3 found)",
+        "[08:22:46] SUCCESS: Front-End / React (3 found)",
+        "[08:22:49] SUCCESS: Writing / Creative (3 found)",
+        "[08:22:52] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Entry Level Market Specialist ( Full Training Provide",
-                    "link": "https://remoteok.com/remote-jobs/remote-entry-level-market-specialist-full-training-provide-hillside-assets-limited-1138770"
+                    "position": "Site Activation Specialist - Germany",
+                    "link": "https://remoteok.com/remote-jobs/remote-site-activation-specialist-germany-syneos-health-1139042"
                 },
                 {
-                    "position": "Geologist IV",
-                    "link": "https://remoteok.com/remote-jobs/remote-geologist-iv-aecom-1139011"
+                    "position": "Clinical Trial Manager",
+                    "link": "https://remoteok.com/remote-jobs/remote-clinical-trial-manager-syneos-health-1139041"
                 }
             ]
         },
@@ -47,16 +47,16 @@
             "query": "Writing / Creative",
             "jobs": [
                 {
+                    "position": "Editor, Axios Local",
+                    "link": "https://jobspresso.co/job/editor-axios-local-axios/"
+                },
+                {
+                    "position": "Associate Creative Director, Copywriter",
+                    "link": "https://jobspresso.co/job/associate-creative-director-copywriter-coinbase/"
+                },
+                {
                     "position": "Developer Relations Lead",
                     "link": "https://jobspresso.co/job/developer-relations-lead-clear-street/"
-                },
-                {
-                    "position": "Communications",
-                    "link": "https://jobspresso.co/job/communications-linear/"
-                },
-                {
-                    "position": "Senior Content Producer",
-                    "link": "https://jobspresso.co/job/senior-content-producer-vanta/"
                 }
             ]
         },
