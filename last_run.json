@@ -1,12 +1,12 @@
 {
-    "last_update": "December 17, 2026 | 01:42 AM",
+    "last_update": "December 17, 2026 | 09:16 AM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[01:42:34] SUCCESS: Machine Learning (3 found)",
-        "[01:42:36] SUCCESS: Front-End / React (3 found)",
-        "[01:42:39] SUCCESS: Writing / Creative (3 found)",
-        "[01:42:42] SUCCESS: Virtual Assistant (0 found)"
+        "[09:16:33] SUCCESS: Machine Learning (3 found)",
+        "[09:16:35] SUCCESS: Front-End / React (3 found)",
+        "[09:16:38] SUCCESS: Writing / Creative (3 found)",
+        "[09:16:41] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Sales Development Representative | UK | Remote",
-                    "link": "https://remoteok.com/remote-jobs/remote-sales-development-representative-uk-remote-grafana-labs-1139071"
+                    "position": "Staff Software Engineer, Full Stack",
+                    "link": "https://remoteok.com/remote-jobs/remote-staff-software-engineer-full-stack-nvidia-1139093"
                 },
                 {
-                    "position": "Strategic Account Executive, France",
-                    "link": "https://remoteok.com/remote-jobs/remote-strategic-account-executive-france-gitlab-1139070"
+                    "position": "RA Regulatory Lead (Regulatory Consultant in Argentina)",
+                    "link": "https://remoteok.com/remote-jobs/remote-ra-regulatory-lead-regulatory-consultant-in-argentina-syneos-health-1139087"
                 }
             ]
         },
@@ -47,16 +47,16 @@
             "query": "Writing / Creative",
             "jobs": [
                 {
+                    "position": "Spanish to Portuguese (Brazil) Lyrics Evaluator/Annotator",
+                    "link": "https://jobspresso.co/job/spanish-to-portuguese-brazil-lyrics-evaluator-annotator-welo-global/"
+                },
+                {
+                    "position": "Japanese to Chinese Lyrics Evaluator/Annotator",
+                    "link": "https://jobspresso.co/job/japanese-to-chinese-lyrics-evaluator-annotator-welo-global/"
+                },
+                {
                     "position": "Senior Developer Advocate",
                     "link": "https://jobspresso.co/job/senior-developer-advocate-1password/"
-                },
-                {
-                    "position": "Editor, Axios Local",
-                    "link": "https://jobspresso.co/job/editor-axios-local-axios/"
-                },
-                {
-                    "position": "Associate Creative Director, Copywriter",
-                    "link": "https://jobspresso.co/job/associate-creative-director-copywriter-coinbase/"
                 }
             ]
         },
