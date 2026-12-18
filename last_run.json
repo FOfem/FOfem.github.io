@@ -1,12 +1,12 @@
 {
-    "last_update": "December 18, 2026 | 03:57 AM",
+    "last_update": "December 18, 2026 | 11:59 AM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[03:57:30] SUCCESS: Machine Learning (3 found)",
-        "[03:57:33] SUCCESS: Front-End / React (3 found)",
-        "[03:57:35] SUCCESS: Writing / Creative (3 found)",
-        "[03:57:39] SUCCESS: Virtual Assistant (0 found)"
+        "[11:59:16] SUCCESS: Machine Learning (3 found)",
+        "[11:59:19] SUCCESS: Front-End / React (3 found)",
+        "[11:59:21] SUCCESS: Writing / Creative (3 found)",
+        "[11:59:24] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Sr Architect, Machine Learning \u2013 Identity, Fraud & Risk",
-                    "link": "https://remoteok.com/remote-jobs/remote-sr-architect-machine-learning-identity-fraud-risk-twilio-1139130"
+                    "position": "Developer Relations Manager Developer Relations Manager - Higher Education and Research - Physical AI",
+                    "link": "https://remoteok.com/remote-jobs/remote-developer-relations-manager-developer-relations-manager-higher-education-and-research-physical-ai-nvidia-1139230"
                 },
                 {
-                    "position": "Senior Backend Engineer (Python), AI Platform: AI Model Services",
-                    "link": "https://remoteok.com/remote-jobs/remote-senior-backend-engineer-python-ai-platform-ai-model-services-gitlab-1139129"
+                    "position": "Team Coach (Project Management)",
+                    "link": "https://remoteok.com/remote-jobs/remote-team-coach-project-management-sa-global-1139226"
                 }
             ]
         },
@@ -30,16 +30,16 @@
             "query": "Front-End / React",
             "jobs": [
                 {
+                    "position": "Senior Engineering Manager",
+                    "link": "https://remoteok.com/remote-jobs/remote-senior-engineering-manager-nectar-1139217"
+                },
+                {
                     "position": "Software Engineer",
                     "link": "https://remoteok.com/remote-jobs/remote-software-engineer-bhg-financial-1138680"
                 },
                 {
                     "position": "Senior Software Developer",
                     "link": "https://remoteok.com/remote-jobs/remote-senior-software-developer-loopio-inc-1138202"
-                },
-                {
-                    "position": "Senior Agentic AI Engineer NDA",
-                    "link": "https://remoteok.com/remote-jobs/remote-senior-agentic-ai-engineer-nda-gt-1137710"
                 }
             ]
         },
@@ -47,16 +47,16 @@
             "query": "Writing / Creative",
             "jobs": [
                 {
+                    "position": "Senior eLearning Developer",
+                    "link": "https://jobspresso.co/job/senior-elearning-developer-delinea/"
+                },
+                {
+                    "position": "Technical Writer",
+                    "link": "https://jobspresso.co/job/technical-writer-tailscale-3/"
+                },
+                {
                     "position": "Spanish to Portuguese (Brazil) Lyrics Evaluator/Annotator",
                     "link": "https://jobspresso.co/job/spanish-to-portuguese-brazil-lyrics-evaluator-annotator-welo-global/"
-                },
-                {
-                    "position": "Japanese to Chinese Lyrics Evaluator/Annotator",
-                    "link": "https://jobspresso.co/job/japanese-to-chinese-lyrics-evaluator-annotator-welo-global/"
-                },
-                {
-                    "position": "Senior Developer Advocate",
-                    "link": "https://jobspresso.co/job/senior-developer-advocate-1password/"
                 }
             ]
         },
