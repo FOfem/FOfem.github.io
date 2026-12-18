@@ -1,12 +1,12 @@
 {
-    "last_update": "December 18, 2026 | 11:59 AM",
+    "last_update": "December 18, 2026 | 05:38 PM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[11:59:16] SUCCESS: Machine Learning (3 found)",
-        "[11:59:19] SUCCESS: Front-End / React (3 found)",
-        "[11:59:21] SUCCESS: Writing / Creative (3 found)",
-        "[11:59:24] SUCCESS: Virtual Assistant (0 found)"
+        "[17:38:10] SUCCESS: Machine Learning (3 found)",
+        "[17:38:13] SUCCESS: Front-End / React (3 found)",
+        "[17:38:15] SUCCESS: Writing / Creative (3 found)",
+        "[17:38:18] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Developer Relations Manager Developer Relations Manager - Higher Education and Research - Physical AI",
-                    "link": "https://remoteok.com/remote-jobs/remote-developer-relations-manager-developer-relations-manager-higher-education-and-research-physical-ai-nvidia-1139230"
+                    "position": "Enterprise Account Executive-Wisconsin",
+                    "link": "https://remoteok.com/remote-jobs/remote-enterprise-account-executive-wisconsin-sailpoint-1139242"
                 },
                 {
-                    "position": "Team Coach (Project Management)",
-                    "link": "https://remoteok.com/remote-jobs/remote-team-coach-project-management-sa-global-1139226"
+                    "position": "Enterprise Account Executive",
+                    "link": "https://remoteok.com/remote-jobs/remote-enterprise-account-executive-zoom-1139241"
                 }
             ]
         },
