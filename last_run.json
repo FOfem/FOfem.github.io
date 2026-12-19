@@ -1,12 +1,12 @@
 {
-    "last_update": "December 19, 2026 | 11:30 AM",
+    "last_update": "December 19, 2026 | 04:32 PM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[11:29:58] SUCCESS: Machine Learning (3 found)",
-        "[11:30:01] SUCCESS: Front-End / React (3 found)",
-        "[11:30:04] SUCCESS: Writing / Creative (3 found)",
-        "[11:30:07] SUCCESS: Virtual Assistant (0 found)"
+        "[16:32:09] SUCCESS: Machine Learning (3 found)",
+        "[16:32:12] SUCCESS: Front-End / React (3 found)",
+        "[16:32:14] SUCCESS: Writing / Creative (3 found)",
+        "[16:32:17] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Azure Cloud Engineer I",
-                    "link": "https://remoteok.com/remote-jobs/remote-azure-cloud-engineer-i-rackspace-1139280"
+                    "position": "Global Business Process Outsourcing (BPO) Program Manager",
+                    "link": "https://remoteok.com/remote-jobs/remote-global-business-process-outsourcing-bpo-program-manager-zoom-1139293"
                 },
                 {
-                    "position": "Clinical Operations Manager",
-                    "link": "https://remoteok.com/remote-jobs/remote-clinical-operations-manager-syneos-health-1139279"
+                    "position": "Account Executive - Splunk SLED - MA",
+                    "link": "https://remoteok.com/remote-jobs/remote-account-executive-splunk-sled-ma-cisco-1139292"
                 }
             ]
         },
@@ -47,16 +47,16 @@
             "query": "Writing / Creative",
             "jobs": [
                 {
+                    "position": "Senior Documentation Engineer",
+                    "link": "https://jobspresso.co/job/senior-documentation-engineer-redpanda-data/"
+                },
+                {
                     "position": "ELA Assessment Item Writer/Editor",
                     "link": "https://jobspresso.co/job/ela-assessment-item-writer-editor-instructure/"
                 },
                 {
                     "position": "Social Studies Assessment Item Writer/Editor",
                     "link": "https://jobspresso.co/job/social-studies-assessment-item-writer-editor-instructure/"
-                },
-                {
-                    "position": "Sr. Copywriter, Paid Media",
-                    "link": "https://jobspresso.co/job/sr-copywriter-paid-media-hims-and-hers/"
                 }
             ]
         },
