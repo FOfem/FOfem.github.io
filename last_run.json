@@ -1,12 +1,12 @@
 {
-    "last_update": "December 18, 2026 | 09:36 PM",
+    "last_update": "December 19, 2026 | 03:53 AM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[21:36:27] SUCCESS: Machine Learning (3 found)",
-        "[21:36:30] SUCCESS: Front-End / React (3 found)",
-        "[21:36:32] SUCCESS: Writing / Creative (3 found)",
-        "[21:36:35] SUCCESS: Virtual Assistant (0 found)"
+        "[03:53:27] SUCCESS: Machine Learning (3 found)",
+        "[03:53:30] SUCCESS: Front-End / React (3 found)",
+        "[03:53:32] SUCCESS: Writing / Creative (3 found)",
+        "[03:53:35] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Enterprise Account Executive-Wisconsin",
-                    "link": "https://remoteok.com/remote-jobs/remote-enterprise-account-executive-wisconsin-sailpoint-1139242"
+                    "position": "Enterprise Account Executive - Netherlands",
+                    "link": "https://remoteok.com/remote-jobs/remote-enterprise-account-executive-netherlands-clickhouse-1139256"
                 },
                 {
-                    "position": "Enterprise Account Executive",
-                    "link": "https://remoteok.com/remote-jobs/remote-enterprise-account-executive-zoom-1139241"
+                    "position": "Senior Business Engineer - Ads",
+                    "link": "https://remoteok.com/remote-jobs/remote-senior-business-engineer-ads-reddit-1139255"
                 }
             ]
         },
