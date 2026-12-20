@@ -1,12 +1,12 @@
 {
-    "last_update": "December 20, 2026 | 03:41 AM",
+    "last_update": "December 20, 2026 | 11:39 AM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[03:41:34] SUCCESS: Machine Learning (3 found)",
-        "[03:41:36] SUCCESS: Front-End / React (3 found)",
-        "[03:41:39] SUCCESS: Writing / Creative (3 found)",
-        "[03:41:42] SUCCESS: Virtual Assistant (0 found)"
+        "[11:39:14] SUCCESS: Machine Learning (3 found)",
+        "[11:39:17] SUCCESS: Front-End / React (3 found)",
+        "[11:39:20] SUCCESS: Writing / Creative (3 found)",
+        "[11:39:22] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Senior Technical Project Manager, Datacenter",
-                    "link": "https://remoteok.com/remote-jobs/remote-senior-technical-project-manager-datacenter-nvidia-1139305"
+                    "position": "Sr. People Operations Specialist - CONTRACT - 6 months",
+                    "link": "https://remoteok.com/remote-jobs/remote-sr-people-operations-specialist-contract-6-months-guidewire-1139328"
                 },
                 {
-                    "position": "Corporate Account Executive - Canada (Remote)",
-                    "link": "https://remoteok.com/remote-jobs/remote-corporate-account-executive-canada-remote-crowdstrike-1139304"
+                    "position": "Forward Deployed Engineer IV- IN",
+                    "link": "https://remoteok.com/remote-jobs/remote-forward-deployed-engineer-iv-in-rackspace-1139327"
                 }
             ]
         },
@@ -47,16 +47,16 @@
             "query": "Writing / Creative",
             "jobs": [
                 {
+                    "position": "Senior Brand Copywriter",
+                    "link": "https://jobspresso.co/job/senior-brand-copywriter-chainguard/"
+                },
+                {
                     "position": "Senior Documentation Engineer",
                     "link": "https://jobspresso.co/job/senior-documentation-engineer-redpanda-data/"
                 },
                 {
                     "position": "ELA Assessment Item Writer/Editor",
                     "link": "https://jobspresso.co/job/ela-assessment-item-writer-editor-instructure/"
-                },
-                {
-                    "position": "Social Studies Assessment Item Writer/Editor",
-                    "link": "https://jobspresso.co/job/social-studies-assessment-item-writer-editor-instructure/"
                 }
             ]
         },
