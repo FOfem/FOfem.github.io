@@ -1,12 +1,12 @@
 {
-    "last_update": "December 19, 2026 | 11:43 PM",
+    "last_update": "December 20, 2026 | 03:41 AM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[23:43:44] SUCCESS: Machine Learning (3 found)",
-        "[23:43:47] SUCCESS: Front-End / React (3 found)",
-        "[23:43:49] SUCCESS: Writing / Creative (3 found)",
-        "[23:43:52] SUCCESS: Virtual Assistant (0 found)"
+        "[03:41:34] SUCCESS: Machine Learning (3 found)",
+        "[03:41:36] SUCCESS: Front-End / React (3 found)",
+        "[03:41:39] SUCCESS: Writing / Creative (3 found)",
+        "[03:41:42] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Global Business Process Outsourcing (BPO) Program Manager",
-                    "link": "https://remoteok.com/remote-jobs/remote-global-business-process-outsourcing-bpo-program-manager-zoom-1139293"
+                    "position": "Senior Technical Project Manager, Datacenter",
+                    "link": "https://remoteok.com/remote-jobs/remote-senior-technical-project-manager-datacenter-nvidia-1139305"
                 },
                 {
-                    "position": "Account Executive - Splunk SLED - MA",
-                    "link": "https://remoteok.com/remote-jobs/remote-account-executive-splunk-sled-ma-cisco-1139292"
+                    "position": "Corporate Account Executive - Canada (Remote)",
+                    "link": "https://remoteok.com/remote-jobs/remote-corporate-account-executive-canada-remote-crowdstrike-1139304"
                 }
             ]
         },
