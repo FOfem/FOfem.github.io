@@ -1,12 +1,12 @@
 {
-    "last_update": "December 20, 2026 | 04:50 PM",
+    "last_update": "December 20, 2026 | 09:06 PM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[16:50:33] SUCCESS: Machine Learning (3 found)",
-        "[16:50:36] SUCCESS: Front-End / React (3 found)",
-        "[16:50:38] SUCCESS: Writing / Creative (3 found)",
-        "[16:50:41] SUCCESS: Virtual Assistant (0 found)"
+        "[21:06:47] SUCCESS: Machine Learning (3 found)",
+        "[21:06:49] SUCCESS: Front-End / React (3 found)",
+        "[21:06:52] SUCCESS: Writing / Creative (3 found)",
+        "[21:06:55] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -47,16 +47,16 @@
             "query": "Writing / Creative",
             "jobs": [
                 {
+                    "position": "Associate, Clinical Content",
+                    "link": "https://jobspresso.co/job/associate-clinical-content-flatiron-health/"
+                },
+                {
                     "position": "Curriculum Content Developer",
                     "link": "https://jobspresso.co/job/curriculum-content-developer-codeai/"
                 },
                 {
                     "position": "Senior Brand Copywriter",
                     "link": "https://jobspresso.co/job/senior-brand-copywriter-chainguard/"
-                },
-                {
-                    "position": "Senior Documentation Engineer",
-                    "link": "https://jobspresso.co/job/senior-documentation-engineer-redpanda-data/"
                 }
             ]
         },
