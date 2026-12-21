@@ -1,12 +1,12 @@
 {
-    "last_update": "December 20, 2026 | 09:06 PM",
+    "last_update": "December 21, 2026 | 03:58 AM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[21:06:47] SUCCESS: Machine Learning (3 found)",
-        "[21:06:49] SUCCESS: Front-End / React (3 found)",
-        "[21:06:52] SUCCESS: Writing / Creative (3 found)",
-        "[21:06:55] SUCCESS: Virtual Assistant (0 found)"
+        "[03:58:46] SUCCESS: Machine Learning (3 found)",
+        "[03:58:49] SUCCESS: Front-End / React (3 found)",
+        "[03:58:51] SUCCESS: Writing / Creative (3 found)",
+        "[03:58:54] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Senior Account Manager",
-                    "link": "https://remoteok.com/remote-jobs/remote-senior-account-manager-revx-1139342"
+                    "position": "Senior Cybersecurity Engineer, Incident Commander",
+                    "link": "https://remoteok.com/remote-jobs/remote-senior-cybersecurity-engineer-incident-commander-nvidia-1139354"
                 },
                 {
-                    "position": "Senior Product Manager - Financials",
-                    "link": "https://remoteok.com/remote-jobs/remote-senior-product-manager-financials-buildertrend-1139341"
+                    "position": "Account Manager, Healthcare - MedTech",
+                    "link": "https://remoteok.com/remote-jobs/remote-account-manager-healthcare-medtech-nvidia-1139353"
                 }
             ]
         },
