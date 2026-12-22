@@ -1,12 +1,12 @@
 {
-    "last_update": "December 22, 2026 | 05:36 AM",
+    "last_update": "December 22, 2026 | 01:30 PM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[05:36:10] SUCCESS: Machine Learning (3 found)",
-        "[05:36:13] SUCCESS: Front-End / React (3 found)",
-        "[05:36:15] SUCCESS: Writing / Creative (3 found)",
-        "[05:36:20] SUCCESS: Virtual Assistant (0 found)"
+        "[13:30:28] SUCCESS: Machine Learning (3 found)",
+        "[13:30:31] SUCCESS: Front-End / React (3 found)",
+        "[13:30:33] SUCCESS: Writing / Creative (3 found)",
+        "[13:30:36] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Sales Executive \u2013 Bank Partnerships & Corporate Travel (India)",
-                    "link": "https://remoteok.com/remote-jobs/remote-sales-executive-bank-partnerships-corporate-travel-india-zact-inc-1139404"
+                    "position": "Business Finance Manager",
+                    "link": "https://remoteok.com/remote-jobs/remote-business-finance-manager-lyzr-inc-1139406"
                 },
                 {
-                    "position": "Corporate Communications Specialist, EMEA",
-                    "link": "https://remoteok.com/remote-jobs/remote-corporate-communications-specialist-emea-nvidia-1139403"
+                    "position": "Principal Product Manager, AI Systems (Remote)",
+                    "link": "https://remoteok.com/remote-jobs/remote-principal-product-manager-ai-systems-remote-crowdstrike-1139401"
                 }
             ]
         },
