@@ -1,12 +1,12 @@
 {
-    "last_update": "December 22, 2026 | 08:41 PM",
+    "last_update": "December 23, 2026 | 01:02 AM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[20:41:13] SUCCESS: Machine Learning (3 found)",
-        "[20:41:16] SUCCESS: Front-End / React (3 found)",
-        "[20:41:18] SUCCESS: Writing / Creative (3 found)",
-        "[20:41:22] SUCCESS: Virtual Assistant (0 found)"
+        "[01:02:15] SUCCESS: Machine Learning (3 found)",
+        "[01:02:18] SUCCESS: Front-End / React (3 found)",
+        "[01:02:21] SUCCESS: Writing / Creative (3 found)",
+        "[01:02:24] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "GCP Cloud Administrator",
-                    "link": "https://remoteok.com/remote-jobs/remote-gcp-cloud-administrator-rackspace-1139429"
+                    "position": "Regional Sales Manager, Enterprise Install Base (Remote, East)",
+                    "link": "https://remoteok.com/remote-jobs/remote-regional-sales-manager-enterprise-install-base-remote-east-glean-1139442"
                 },
                 {
-                    "position": "Senior Product Marketing Manager",
-                    "link": "https://remoteok.com/remote-jobs/remote-senior-product-marketing-manager-the-nielsen-company-1139428"
+                    "position": "Staff Software Engineer - Backend",
+                    "link": "https://remoteok.com/remote-jobs/remote-staff-software-engineer-backend-agiloft-1139441"
                 }
             ]
         },
