@@ -1,12 +1,12 @@
 {
-    "last_update": "December 24, 2026 | 06:19 PM",
+    "last_update": "December 25, 2026 | 01:05 AM",
     "status": "Online",
-    "total_found": 6,
+    "total_found": 9,
     "logs": [
-        "[18:19:06] SUCCESS: Machine Learning (3 found)",
-        "[18:19:09] SUCCESS: Front-End / React (3 found)",
-        "[18:19:11] SUCCESS: Writing / Creative (0 found)",
-        "[18:19:13] SUCCESS: Virtual Assistant (0 found)"
+        "[01:04:49] SUCCESS: Machine Learning (3 found)",
+        "[01:04:52] SUCCESS: Front-End / React (3 found)",
+        "[01:04:54] SUCCESS: Writing / Creative (3 found)",
+        "[01:04:57] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Director, Account Management - Digital Partnerships & Fintech",
-                    "link": "https://remoteok.com/remote-jobs/remote-director-account-management-digital-partnerships-fintech-mastercard-1139518"
+                    "position": "Senior Revenue Analytics Analyst",
+                    "link": "https://remoteok.com/remote-jobs/remote-senior-revenue-analytics-analyst-gitlab-1139522"
                 },
                 {
-                    "position": "Principal Biostatistician - Biomarker - Anywhere in Europe",
-                    "link": "https://remoteok.com/remote-jobs/remote-principal-biostatistician-biomarker-anywhere-in-europe-syneos-health-1139514"
+                    "position": "Engineering Manager, Trigger and Catalogue",
+                    "link": "https://remoteok.com/remote-jobs/remote-engineering-manager-trigger-and-catalogue-gitlab-1139521"
                 }
             ]
         },
@@ -45,7 +45,20 @@
         },
         {
             "query": "Writing / Creative",
-            "jobs": []
+            "jobs": [
+                {
+                    "position": "Math Curriculum Designer, Grades 6-12",
+                    "link": "https://jobspresso.co/job/math-curriculum-designer-grades-6-12-ixl-learning/"
+                },
+                {
+                    "position": "Instructional Designer, OSINT Training \u2013 TRM Academy",
+                    "link": "https://jobspresso.co/job/instructional-designer-osint-training-trm-academy-trm-labs/"
+                },
+                {
+                    "position": "Senior Writer, Content Marketing",
+                    "link": "https://jobspresso.co/job/senior-writer-content-marketing-flodesk/"
+                }
+            ]
         },
         {
             "query": "Virtual Assistant",
