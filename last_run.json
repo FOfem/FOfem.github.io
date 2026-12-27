@@ -1,12 +1,12 @@
 {
-    "last_update": "December 26, 2026 | 09:24 PM",
+    "last_update": "December 27, 2026 | 04:22 AM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[21:23:49] SUCCESS: Machine Learning (3 found)",
-        "[21:23:52] SUCCESS: Front-End / React (3 found)",
-        "[21:23:54] SUCCESS: Writing / Creative (3 found)",
-        "[21:23:57] SUCCESS: Virtual Assistant (0 found)"
+        "[04:21:59] SUCCESS: Machine Learning (3 found)",
+        "[04:22:02] SUCCESS: Front-End / React (3 found)",
+        "[04:22:04] SUCCESS: Writing / Creative (3 found)",
+        "[04:22:07] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Director, Federal PPS & Partner Delivery (Remote)",
-                    "link": "https://remoteok.com/remote-jobs/remote-director-federal-pps-partner-delivery-remote-crowdstrike-1139536"
+                    "position": "Content Orchestrator",
+                    "link": "https://remoteok.com/remote-jobs/remote-content-orchestrator-mission-inbox-1139538"
                 },
                 {
-                    "position": "Professional Services Associate Project Manager (Remote)",
-                    "link": "https://remoteok.com/remote-jobs/remote-professional-services-associate-project-manager-remote-crowdstrike-1139535"
+                    "position": "Front End Developer",
+                    "link": "https://remoteok.com/remote-jobs/remote-front-end-developer-cambridge-information-group-1137597"
                 }
             ]
         },
