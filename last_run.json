@@ -1,12 +1,12 @@
 {
-    "last_update": "December 31, 2026 | 05:01 AM",
+    "last_update": "December 31, 2026 | 01:55 PM",
     "status": "Online",
-    "total_found": 6,
+    "total_found": 9,
     "logs": [
-        "[05:01:08] SUCCESS: Machine Learning (3 found)",
-        "[05:01:11] SUCCESS: Front-End / React (3 found)",
-        "[05:01:13] SUCCESS: Writing / Creative (0 found)",
-        "[05:01:15] SUCCESS: Virtual Assistant (0 found)"
+        "[13:54:57] SUCCESS: Machine Learning (3 found)",
+        "[13:55:00] SUCCESS: Front-End / React (3 found)",
+        "[13:55:02] SUCCESS: Writing / Creative (3 found)",
+        "[13:55:05] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Solutions Architect - Financial Services",
-                    "link": "https://remoteok.com/remote-jobs/remote-solutions-architect-financial-services-gitlab-1139612"
+                    "position": "Senior Product Designer",
+                    "link": "https://remoteok.com/remote-jobs/remote-senior-product-designer-super-dispatch-1139618"
                 },
                 {
-                    "position": "Enterprise Account Director, Department of Defense",
-                    "link": "https://remoteok.com/remote-jobs/remote-enterprise-account-director-department-of-defense-yubico-inc-1139611"
+                    "position": "Sr. Manager, Core Operations",
+                    "link": "https://remoteok.com/remote-jobs/remote-sr-manager-core-operations-samsara-1139615"
                 }
             ]
         },
@@ -45,7 +45,20 @@
         },
         {
             "query": "Writing / Creative",
-            "jobs": []
+            "jobs": [
+                {
+                    "position": "(Fluent English and Ukrainian) Content Writer",
+                    "link": "https://jobspresso.co/job/fluent-english-and-ukrainian-content-writer-supportyourapp/"
+                },
+                {
+                    "position": "Sr. Proposal Lead",
+                    "link": "https://jobspresso.co/job/sr-proposal-lead-rightway/"
+                },
+                {
+                    "position": "Senior Copywriter",
+                    "link": "https://jobspresso.co/job/senior-copywriter-talkiatry/"
+                }
+            ]
         },
         {
             "query": "Virtual Assistant",
