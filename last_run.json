@@ -1,12 +1,12 @@
 {
-    "last_update": "December 30, 2026 | 09:03 PM",
+    "last_update": "December 31, 2026 | 05:01 AM",
     "status": "Online",
-    "total_found": 9,
+    "total_found": 6,
     "logs": [
-        "[21:03:18] SUCCESS: Machine Learning (3 found)",
-        "[21:03:21] SUCCESS: Front-End / React (3 found)",
-        "[21:03:23] SUCCESS: Writing / Creative (3 found)",
-        "[21:03:27] SUCCESS: Virtual Assistant (0 found)"
+        "[05:01:08] SUCCESS: Machine Learning (3 found)",
+        "[05:01:11] SUCCESS: Front-End / React (3 found)",
+        "[05:01:13] SUCCESS: Writing / Creative (0 found)",
+        "[05:01:15] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "NA Commercial Head, Marketing Effectiveness",
-                    "link": "https://remoteok.com/remote-jobs/remote-na-commercial-head-marketing-effectiveness-nielseniq-1139607"
+                    "position": "Solutions Architect - Financial Services",
+                    "link": "https://remoteok.com/remote-jobs/remote-solutions-architect-financial-services-gitlab-1139612"
                 },
                 {
-                    "position": "Practice Growth Specialist",
-                    "link": "https://remoteok.com/remote-jobs/remote-practice-growth-specialist-fullscript-1139604"
+                    "position": "Enterprise Account Director, Department of Defense",
+                    "link": "https://remoteok.com/remote-jobs/remote-enterprise-account-director-department-of-defense-yubico-inc-1139611"
                 }
             ]
         },
@@ -45,20 +45,7 @@
         },
         {
             "query": "Writing / Creative",
-            "jobs": [
-                {
-                    "position": "VP, Strategic Communications",
-                    "link": "https://jobspresso.co/job/vp-strategic-communications-lumin-digital/"
-                },
-                {
-                    "position": "French Creative UI and Marketing Linguist",
-                    "link": "https://jobspresso.co/job/french-creative-ui-and-marketing-linguist-welo-global/"
-                },
-                {
-                    "position": "Content & Communications Manager",
-                    "link": "https://jobspresso.co/job/content-and-communications-manager-safebreach/"
-                }
-            ]
+            "jobs": []
         },
         {
             "query": "Virtual Assistant",
