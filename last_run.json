@@ -1,12 +1,12 @@
 {
-    "last_update": "December 31, 2026 | 01:55 PM",
+    "last_update": "December 31, 2026 | 09:12 PM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[13:54:57] SUCCESS: Machine Learning (3 found)",
-        "[13:55:00] SUCCESS: Front-End / React (3 found)",
-        "[13:55:02] SUCCESS: Writing / Creative (3 found)",
-        "[13:55:05] SUCCESS: Virtual Assistant (0 found)"
+        "[21:12:19] SUCCESS: Machine Learning (3 found)",
+        "[21:12:22] SUCCESS: Front-End / React (3 found)",
+        "[21:12:25] SUCCESS: Writing / Creative (3 found)",
+        "[21:12:28] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Senior Product Designer",
-                    "link": "https://remoteok.com/remote-jobs/remote-senior-product-designer-super-dispatch-1139618"
+                    "position": "Applied AI Solution Architect (Remote Opportunity)",
+                    "link": "https://remoteok.com/remote-jobs/remote-applied-ai-solution-architect-remote-opportunity-vetsez-1139624"
                 },
                 {
-                    "position": "Sr. Manager, Core Operations",
-                    "link": "https://remoteok.com/remote-jobs/remote-sr-manager-core-operations-samsara-1139615"
+                    "position": "Cybersecurity AI Product Engineer, Software Enterprise Products",
+                    "link": "https://remoteok.com/remote-jobs/remote-cybersecurity-ai-product-engineer-software-enterprise-products-nvidia-1139622"
                 }
             ]
         },
